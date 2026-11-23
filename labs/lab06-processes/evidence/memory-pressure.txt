@@ -1,0 +1,12 @@
+free -h   # BEFORE
+               total        used        free      shared  buff/cache   available
+Mem:           1.6Gi       526Mi       424Mi       1.3Mi       833Mi       1.0Gi
+Swap:          1.6Gi        12Ki       1.6Gi
+# DURING
+               total        used        free      shared  buff/cache   available
+Mem:           1.6Gi       1.5Gi        79Mi       1.2Mi       126Mi        66Mi
+Swap:          1.6Gi       634Mi       1.0Gi
+# AFTER
+               total        used        free      shared  buff/cache   available
+Mem:           1.6Gi       482Mi       832Mi       1.1Mi       427Mi       1.1Gi
+Swap:          1.6Gi        15Mi       1.6Gi
