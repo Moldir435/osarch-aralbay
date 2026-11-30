@@ -1,0 +1,81 @@
+=== Задание 14 ===
+C:\Users\Huawei>findstr /i /n "user1" C:\dojo\logs\app.log
+1:INFO user1 login ok
+10:INFO user10 login ok
+11:INFO user11 login ok
+12:INFO user12 login ok
+13:INFO user13 login ok
+14:INFO user14 login ok
+15:INFO user15 login ok
+16:INFO user16 login ok
+17:INFO user17 login ok
+18:INFO user18 login ok
+19:INFO user19 login ok
+31:ERROR disk quota exceeded for user1
+38:WARN slow response for user1
+
+=== Задание 17 ===
+C:\Users\Huawei>netstat -ano | findstr ":135" | findstr LISTENING
+  TCP    0.0.0.0:135            0.0.0.0:0              LISTENING       1376
+  TCP    127.0.0.1:13579        0.0.0.0:0              LISTENING       11332
+  TCP    [::]:135               [::]:0                 LISTENING       1376
+
+C:\Users\Huawei>tasklist /svc /fi "pid eq 1376"
+
+Имя образа                     PID Службы
+========================= ======== ============================================
+svchost.exe                   1376 RpcEptMapper, RpcSs
+
+=== Задание 18 ===
+C:\Windows\System32\drivers\etc>(echo.& echo 127.0.0.1 dojo.test) >> hosts
+
+C:\Windows\System32\drivers\etc>ipconfig /flushdns
+Кэш сопоставителя DNS успешно очищен.
+
+C:\Windows\System32\drivers\etc>ping -n 1 dojo.test
+
+Обмен пакетами с dojo.test [127.0.0.1] с 32 байтами данных:
+Ответ от 127.0.0.1: число байт=32 время<1мс TTL=128
+
+Статистика Ping для 127.0.0.1:
+    Пакетов: отправлено = 1, получено = 1, потеряно = 0
+    (0% потерь)
+
+--- откат ---
+C:\Windows\System32\drivers\etc>copy /y hosts.bak hosts
+Скопировано файлов:         1.
+
+C:\Windows\System32\drivers\etc>ipconfig /flushdns
+Кэш сопоставителя DNS успешно очищен.
+
+C:\Windows\System32\drivers\etc>ping -n 1 dojo.test
+При проверке связи не удалось обнаружить узел dojo.test.
+Проверьте имя узла и повторите попытку.
+
+=== Задание 19 ===
+C:\Windows\System32\drivers\etc>for /r C:\dojo %f in (*) do @echo %f %~zf
+C:\dojo\errors.txt 16
+C:\dojo\notes.txt 21
+C:\dojo\procs.txt 10142
+C:\dojo\scores.txt 51
+C:\dojo\backup\app.log 1071
+C:\dojo\logs\app.log 1071
+
+=== Задание 20 ===
+C:\Windows\System32\drivers\etc>robocopy C:\dojo\logs C:\dojo\backup\logs /MIR /LOG+:C:\dojo\robocopy.log
+C:\Windows\System32\drivers\etc>echo %errorlevel%
+1
+
+C:\Windows\System32\drivers\etc>echo test > C:\dojo\logs\new.txt
+C:\Windows\System32\drivers\etc>robocopy C:\dojo\logs C:\dojo\backup\logs /MIR /LOG+:C:\dojo\robocopy.log
+C:\Windows\System32\drivers\etc>echo %errorlevel%
+1
+
+C:\Windows\System32\drivers\etc>del C:\dojo\logs\new.txt
+C:\Windows\System32\drivers\etc>robocopy C:\dojo\logs C:\dojo\backup\logs /MIR /LOG+:C:\dojo\robocopy.log
+C:\Windows\System32\drivers\etc>echo %errorlevel%
+2
+
+C:\Windows\System32\drivers\etc>robocopy C:\dojo\logs C:\dojo\backup\logs /MIR /LOG+:C:\dojo\robocopy.log
+C:\Windows\System32\drivers\etc>echo %errorlevel%
+0
