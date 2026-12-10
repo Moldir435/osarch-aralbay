@@ -1,6 +1,6 @@
 # Lab 8 — Bandit 0–12, and your first bash script
 
-Pair: Aralbay / <partner surname>   Driver first half: <fill in>
+Pair:None   Driver first half:Moldir
 Machine: Windows host (PowerShell), Ubuntu Server guest `lab01`
 Date: 06.12.2026
 
