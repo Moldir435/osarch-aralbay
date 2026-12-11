@@ -1,6 +1,6 @@
 # Lab 9 — The help-system scavenger hunt
 
-Pair: <surname> / <partner surname>   Driver first half: <who>
+Pair:None   Driver first half:Moldir
 Machine: Windows, PowerShell 7.7.1
 Date: 10.12.2026
 
