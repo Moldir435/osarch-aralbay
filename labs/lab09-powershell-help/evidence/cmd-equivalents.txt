@@ -1,0 +1,98 @@
+C:\> net stop /help
+Синтаксис данной команды:
+
+NET STOP
+service
+
+Команда NET STOP останавливает службы Windows.
+
+Остановка службы приводит к завершению всех используемых ею сетевых
+соединений. Кроме того, некоторые службы зависят от других служб. Остановка
+одной службы может привести к остановке других служб.
+
+Некоторые службы невозможно остановить.
+
+имя_службы   Может быть одной из следующих служб:
+   BROWSER
+   DHCP CLIENT
+   FILE REPLICATION
+   NETLOGON
+   REMOTE ACCESS CONNECTION MANAGER
+   ROUTING AND REMOTE ACCESS
+   SCHEDULE
+   SERVER
+   SPOOLER
+   TCP/IP NETBIOS HELPER
+   UPS
+   WORKSTATION
+
+Команда NET STOP может также использоваться для остановки служб,
+не входящих в состав Windows.
+
+NET HELP имя_команды | MORE - постраничный просмотр справки.
+
+C:\> dir /A:H
+ Том в устройстве C не имеет метки.
+ Серийный номер тома: 3243-3C36
+
+ Содержимое папки C:\Users\Huawei
+
+31.05.2025  21:06    <DIR>          AppData
+31.05.2025  21:06    <JUNCTION>     Application Data [C:\Users\Huawei\AppData\Roaming]
+31.05.2025  21:06    <JUNCTION>     Cookies [C:\Users\Huawei\AppData\Local\Microsoft\Windows\INetCookies]
+31.05.2025  21:06    <JUNCTION>     Local Settings [C:\Users\Huawei\AppData\Local]
+31.05.2025  21:06    <JUNCTION>     NetHood [C:\Users\Huawei\AppData\Roaming\Microsoft\Windows\Network Shortcuts]
+10.12.2026  21:10         2 359 296 NTUSER.DAT
+31.05.2025  21:06           663 552 ntuser.dat.LOG1
+31.05.2025  21:06           393 216 ntuser.dat.LOG2
+31.05.2025  21:06            65 536 NTUSER.DAT{2ad838bc-efea-11ee-a54d-000d3a94eaa1}.TM.blf
+31.05.2025  21:06           524 288 NTUSER.DAT{2ad838bc-efea-11ee-a54d-000d3a94eaa1}.TMContainer00000000000000000001.regtrans-ms
+31.05.2025  21:06           524 288 NTUSER.DAT{2ad838bc-efea-11ee-a54d-000d3a94eaa1}.TMContainer00000000000000000002.regtrans-ms
+31.05.2025  21:06                20 ntuser.ini
+31.05.2025  21:06    <JUNCTION>     PrintHood [C:\Users\Huawei\AppData\Roaming\Microsoft\Windows\Printer Shortcuts]
+31.05.2025  21:06    <JUNCTION>     Recent [C:\Users\Huawei\AppData\Roaming\Microsoft\Windows\Recent]
+31.05.2025  21:06    <JUNCTION>     SendTo [C:\Users\Huawei\AppData\Roaming\Microsoft\Windows\SendTo]
+31.05.2025  21:06    <JUNCTION>     главное меню [C:\Users\Huawei\AppData\Roaming\Microsoft\Windows\Start Menu]
+31.05.2025  21:06    <JUNCTION>     Мои документы [C:\Users\Huawei\Documents]
+31.05.2025  21:06    <JUNCTION>     Шаблоны [C:\Users\Huawei\AppData\Roaming\Microsoft\Windows\Templates]
+               7 файлов      4 530 196 байт
+              11 папок  377 715 671 040 байт свободно
+
+C:\> more /?
+Последовательный вывод данных по частям размером в один экран.
+
+MORE [/E [/C] [/P] [/S] [/Tn] [+n]] < [диск:][путь]имя_файла
+имя_команды | MORE [/E [/C] [/P] [/S] [/Tn] [+n]]
+MORE /E [/C] [/P] [/S] [/Tn] [+n] [файлы]
+
+ [диск:][путь]имя_файла Файл, отображаемый
+ по фрагментам.
+
+ имя_команды Команда, вывод которой
+ отображается на экране.
+
+ /E Разрешение использования дополнительных возможностей.
+ /C Очистка экрана перед выводом каждой страницы.
+ /P Учет символов перевода страницы.
+ /S Сжатие нескольких пустых строк в одну строку.
+ /Tn Замена символов табуляции n пробелами (по умолчанию n = 8).
+
+ Стандартный набор ключей можно поместить
+ в переменную среды MORE.
+
+ +n Начало вывода первого файла со строки с номером n.
+
+ файлы Список отображаемых файлов. Для разделения имен файлов
+ в списке используйте пробелы.
+
+ Если использование дополнительных возможностей разрешено, в ответ
+ на приглашение -- More -- можно вводить следующие команды:
+
+ P n Вывод следующих n строк.
+ S n Пропуск следующих n строк.
+ F Вывод следующего файла.
+ Q Завершение работы.
+ = Вывод номера строки.
+ ? Вывод строки подсказки.
+ <пробел> Вывод следующей страницы.
+ <ENTER> Вывод следующей строки.
