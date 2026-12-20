@@ -1,0 +1,62 @@
+﻿
+ИМЯ
+    C:\Users\Huawei\Downloads\repo_starter\tickets\ticket4-hr-csv\Build-StaffReport.ps1
+    
+ОПИСАНИЕ
+    Cleans the HR staff CSV export and generates a department report.
+    
+    
+СИНТАКСИС
+    C:\Users\Huawei\Downloads\repo_starter\tickets\ticket4-hr-csv\Build-StaffReport.ps1 [-InputPath] <String> [-OutputD
+    ir] <String> [<CommonParameters>]
+    
+    
+ОПИСАНИЕ
+    Imports a raw HR CSV file, normalises names, emails, department names, and dates,
+    removes duplicate records by normalised email, flags unrepairable rows instead of
+    dropping them, writes staff-clean.csv and staff-report.html, and prints a summary.
+    
+
+ПАРАМЕТРЫ
+    -InputPath <String>
+        Path to the source raw CSV file.
+        
+        Требуется?                   true
+        Позиция?                     1
+        Значение по умолчанию                
+        Принимать входные данные конвейера?false
+        Принимать подстановочные знаки?false
+        
+    -OutputDir <String>
+        Directory where staff-clean.csv and staff-report.html will be saved.
+        
+        Требуется?                   true
+        Позиция?                     2
+        Значение по умолчанию                
+        Принимать входные данные конвейера?false
+        Принимать подстановочные знаки?false
+        
+    <CommonParameters>
+        Этот командлет поддерживает общие параметры: Verbose, Debug,
+        ErrorAction, ErrorVariable, WarningAction, WarningVariable,
+        OutBuffer, PipelineVariable и OutVariable. Дополнительные сведения см. в статье 
+        about_CommonParameters (https:/go.microsoft.com/fwlink/?LinkID=113216). 
+    
+ВХОДНЫЕ ДАННЫЕ
+    
+ВЫХОДНЫЕ ДАННЫЕ
+    
+    -------------------------- ПРИМЕР 1 --------------------------
+    
+    PS C:\>.\Build-StaffReport.ps1 -InputPath .\input\staff-raw.csv -OutputDir .\output
+    
+    
+    
+    
+    
+    
+    
+ССЫЛКИ ПО ТЕМЕ
+
+
+

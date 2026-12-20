@@ -1,0 +1,9 @@
+﻿C:\Users\Huawei\Downloads\repo_starter\tickets\ticket4-hr-csv\Build-StaffReport.ps1 : Input file not found: .\input\doe
+s-not-exist.csv
+строка:1 знак:1
++ .\Build-StaffReport.ps1 -InputPath .\input\does-not-exist.csv -Output ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:) [Write-Error], WriteErrorException
+    + FullyQualifiedErrorId : Microsoft.PowerShell.Commands.WriteErrorException,Build-StaffReport.ps1
+ 
+EXIT_CODE=1

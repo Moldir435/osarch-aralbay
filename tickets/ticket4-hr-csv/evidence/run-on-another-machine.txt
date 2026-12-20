@@ -1,0 +1,35 @@
+PowerShell 7.7.1
+PS C:\Users\Админ\Desktop\test-ticket4> $PSVersionTable.PSVersion; .\Build-StaffReport.ps1 -InputPath .\input\staff-raw.csv -OutputDir .\output; Get-ChildItem .\output
+
+Major  Minor  Patch  PreReleaseLabel BuildLabel
+-----  -----  -----  --------------- ----------
+7      7      1
+.\Build-StaffReport.ps1: Невозможно загрузить файл C:\Users\Админ\Desktop\test-ticket4\Build-StaffReport.ps1. Файл C:\Users\Админ\Desktop\test-ticket4\Build-StaffReport.ps1 не содержит цифровой подписи. Невозможно выполнить этот сценарий в текущей системе. Для получения дополнительной информации о запуске сценариев и настройке политики выполнения см. раздел about_Execution_Policies по адресу https://go.microsoft.com/fwlink/?LinkID=135170.
+Get-ChildItem: не удается найти путь "C:\Users\Админ\Desktop\test-ticket4\output", поскольку он не существует.
+
+PS C:\Users\Админ\Desktop\test-ticket4> Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+PS C:\Users\Админ\Desktop\test-ticket4> $PSVersionTable.PSVersion; .\Build-StaffReport.ps1 -InputPath .\input\staff-raw.csv -OutputDir .\output; Get-ChildItem .\output
+
+Major  Minor  Patch  PreReleaseLabel BuildLabel
+-----  -----  -----  --------------- ----------
+7      7      1
+ВНИМАНИЕ! Параметр "NoTypeInformation" устарел. This parameter is obsolete and has no effect. The default behavior is to not include type information. Use -IncludeTypeInformation to include type information.
+=== Staff Report Summary ===
+Rows in:                  47
+Duplicates removed:       5
+Unique rows exported:     42
+Flagged as unrepairable:  4
+Clean CSV:                .\output\staff-clean.csv
+HTML report:              .\output\staff-report.html
+
+LastWriteTime : 20.12.2026 16:40:57
+Length        : 5143
+Name          : staff-clean.csv
+
+
+LastWriteTime : 20.12.2026 16:40:57
+Length        : 10004
+Name          : staff-report.html
+
+
+PS C:\Users\Админ\Desktop\test-ticket4>
