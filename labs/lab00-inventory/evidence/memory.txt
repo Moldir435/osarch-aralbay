@@ -1,0 +1,42 @@
+PS> Get-CimInstance Win32_PhysicalMemory | Format-List DeviceLocator,@{n="SizeGB";e={$_.Capacity/1GB}},Speed,ConfiguredClockSpeed
+
+DeviceLocator        : Controller0-ChannelA
+SizeGB               : 2
+Speed                : 4267
+ConfiguredClockSpeed : 4267
+
+DeviceLocator        : Controller0-ChannelB
+SizeGB               : 2
+Speed                : 4267
+ConfiguredClockSpeed : 4267
+
+DeviceLocator        : Controller0-ChannelC
+SizeGB               : 2
+Speed                : 4267
+ConfiguredClockSpeed : 4267
+
+DeviceLocator        : Controller0-ChannelD
+SizeGB               : 2
+Speed                : 4267
+ConfiguredClockSpeed : 4267
+
+DeviceLocator        : Controller1-ChannelA
+SizeGB               : 2
+Speed                : 4267
+ConfiguredClockSpeed : 4267
+
+DeviceLocator        : Controller1-ChannelB
+SizeGB               : 2
+Speed                : 4267
+ConfiguredClockSpeed : 4267
+
+DeviceLocator        : Controller1-ChannelC
+SizeGB               : 2
+Speed                : 4267
+ConfiguredClockSpeed : 4267
+
+DeviceLocator        : Controller1-ChannelD
+SizeGB               : 2
+Speed                : 4267
+ConfiguredClockSpeed : 4267
+

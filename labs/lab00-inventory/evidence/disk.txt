@@ -1,0 +1,13 @@
+PS> Get-PhysicalDisk | Format-List FriendlyName,MediaType,BusType,@{n="SizeGB";e={[math]::Round($_.Size/1GB,1)}}
+
+FriendlyName : WD PC SN740 SDDPNQD-512G-1127
+MediaType    : SSD
+BusType      : NVMe
+SizeGB       : 476,9
+
+PS> Get-Volume -DriveLetter C | Format-List DriveLetter,@{n="FreeGB";e={[math]::Round($_.SizeRemaining/1GB,1)}},@{n="SizeGB";e={[math]::Round($_.Size/1GB,1)}}
+
+DriveLetter : C
+FreeGB      : 353,3
+SizeGB      : 476,8
+
