@@ -1,0 +1,145 @@
+Script started on 2026-12-27 13:00:05+00:00 [TERM="xterm-256color" TTY="/dev/pts/1" COLUMNS="156" LINES="45"]
+[?2004h]0;moldirrr@lab01: ~/lab11-two-shells[01;32mmoldirrr@lab01[00m:[01;34m~/lab11-two-shells[00m$ [7mbash scripts/tool.sh[27mbash scripts/tool.sh
+[?2004l
+1 - место на диске
+2 - 10 самых больших файлов
+3 - последние 20 записей лога
+4 - кто сейчас в системе
+0 - выход
+Выберите пункт: 1
+Filesystem                         Size  Used Avail Use% Mounted on
+tmpfs                              319M  1.3M  318M   1% /run
+/dev/mapper/ubuntu--vg-ubuntu--lv  9.8G  5.6G  3.8G  60% /
+tmpfs                              798M     0  798M   0% /dev/shm
+none                               1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+none                               1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+/dev/sda2                          1.8G  183M  1.5G  12% /boot
+tmpfs                              798M     0  798M   0% /tmp
+none                               1.0M     0  1.0M   0% /run/credentials/systemd-networkd.service
+none                               1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs                              160M  8.0K  160M   1% /run/user/1000
+
+1 - место на диске
+2 - 10 самых больших файлов
+3 - последние 20 записей лога
+4 - кто сейчас в системе
+0 - выход
+Выберите пункт: 2
+Введите путь к папке: /var/log
+16777216 /var/log/journal/06177c982c0f485eb932f8e1c1a03573/system@f2deb075b6d542c6b641c544e009cfb3-0000000000007389-0006607b7767ccb9.journal
+8388608 /var/log/journal/06177c982c0f485eb932f8e1c1a03573/user-1000@f2deb075b6d542c6b641c544e009cfb3-000000000000b81f-000661f26b180635.journal
+8388608 /var/log/journal/06177c982c0f485eb932f8e1c1a03573/user-1000@f2deb075b6d542c6b641c544e009cfb3-00000000000073db-0006607b79117f68.journal
+8388608 /var/log/journal/06177c982c0f485eb932f8e1c1a03573/user-1000@f2deb075b6d542c6b641c544e009cfb3-0000000000006929-0006603cbd99acf1.journal
+8388608 /var/log/journal/06177c982c0f485eb932f8e1c1a03573/user-1000@f2deb075b6d542c6b641c544e009cfb3-0000000000005cd9-0006600ef0b2964f.journal
+8388608 /var/log/journal/06177c982c0f485eb932f8e1c1a03573/user-1000@f2deb075b6d542c6b641c544e009cfb3-000000000000514b-00065fc442e1ff0b.journal
+8388608 /var/log/journal/06177c982c0f485eb932f8e1c1a03573/user-1000@f2deb075b6d542c6b641c544e009cfb3-0000000000004727-00065fc3f27e380d.journal
+8388608 /var/log/journal/06177c982c0f485eb932f8e1c1a03573/user-1000@f2deb075b6d542c6b641c544e009cfb3-0000000000003d40-00065fc39a1870e6.journal
+8388608 /var/log/journal/06177c982c0f485eb932f8e1c1a03573/user-1000@f2deb075b6d542c6b641c544e009cfb3-0000000000002797-00065f086c5da595.journal
+8388608 /var/log/journal/06177c982c0f485eb932f8e1c1a03573/user-1000@f2deb075b6d542c6b641c544e009cfb3-0000000000001d71-00065eabbf2b40c9.journal
+
+1 - место на диске
+2 - 10 самых больших файлов
+3 - последние 20 записей лога
+4 - кто сейчас в системе
+0 - выход
+Выберите пункт: 3
+Dec 27 12:44:51 lab01 systemd[1]: Starting upower.service - Daemon for power management...
+Dec 27 12:44:51 lab01 dbus-daemon[1316]: [system] Successfully activated service 'org.freedesktop.UPower'
+Dec 27 12:44:51 lab01 systemd[1]: Started upower.service - Daemon for power management.
+Dec 27 12:44:51 lab01 fwupd[2543]: 12:44:51.421 FuMain               fwupd 2.1.1 ready for requests (locale en_US.UTF-8)
+Dec 27 12:44:51 lab01 dbus-daemon[1316]: [system] Successfully activated service 'org.freedesktop.fwupd'
+Dec 27 12:44:51 lab01 systemd[1]: Started fwupd.service - Firmware update daemon.
+Dec 27 12:44:51 lab01 fwupdmgr[2536]: Updating lvfs
+Dec 27 12:44:54 lab01 fwupdmgr[2536]: Successfully downloaded new metadata:
+Dec 27 12:44:54 lab01 fwupdmgr[2536]:  • No devices are updesktop.fwupd'
+Dec 27 12:44:51 lab01 systemd[1]: Started fwupd.service - Firmware update daemon.
+Dec 27 12:44:51 lab01 fwupdmgr[2536]: Updating lvfs
+Dec 27 12:44:54 lab01 fwupdmgr[2536]: Successfully downloaded new metadata:
+Dec 27 12:44:54 lab01 fwupdmgr[2536]:  • No devices are updatable
+Dec 27 12:44:54 lab01 systemd[1]: fwupd-refresh.service: Deactivated successfully.
+Dec 27 12:44:54 lab01 systemd[1]: Finished fwupd-refresh.service - Refresh fwupd metadata and update motd.
+Dec 27 12:49:54 lab01 systemd[1]: fwupd.service: Deactivated successfully.
+Dec 27 12:49:54 lab01 systemd[1]: fwupd.service: Consumed 1.386s CPU time over 5min 3.448s wall clock time, 220.8M memory peak.
+Dec 27 12:50:04 lab01 systemd[1]: Starting sysstat-collect.service - system activity accounting tool...
+Dec 27 12:50:04 lab01 systemd[1]: sysstat-collect.service: Deactivated successfully.
+Dec 27 12:50:04 lab01 systemd[1]: Finished sysstat-collect.service - system activity accounting tool.
+Dec 27 12:54:26 lab01 kernel: [0;1;38:5:185m[0;1;39m[0;1;38:5:185mworkqueue: drain_vmap_area_work hogged CPU for >10000us 1027 times, consider switching to WQ_UNBOUND[0m
+Dec 27 13:00:04 lab01 systemd[1]: Starting sysstat-collect.service - system activity accounting tool...
+Dec 27 13:00:04 lab01 systemd[1]: sysstat-collect.service: Deactivated successfully.
+Dec 27 13:00:04 lab01 systemd[1]: Finished sysstat-collect.service - system activity accounting tool.
+
+1 - место на диске
+2 - 10 самых больших файлов
+3 - последние 20 записей лога
+4 - кто сейчас в системе
+0 - выход
+Выберите пункт: 4
+[4mSESSION[0m[4m [0m[4m UID[0m[4m [0m[4mUSER    [0m[4m [0m[4mSEAT [0m[4m [0m[4mLEADER[0m[4m [0m[4mCLASS  [0m[4m [0m[4mTTY [0m[4m [0m[4mIDLE[0m[4m [0m[4mSINCE      [0m
+      1 1000 moldirrr seat0 1974   user    tty1 yes  1h 6min ago
+      2 1000 moldirrr [0;38:5:245m-    [0m 2090   manager [0;38:5:245m-   [0m no   [0;38:5:245m-          [0m
+      3 1000 moldirrr [0;38:5:245m-    [0m 2317   user    [0;38:5:245m-   [0m no   [0;38:5:245m-          [0m
+
+3 sessions listed.
+
+1 - место на диске
+2 - 10 самых больших файлов
+3 - последние 20 записей лога
+4 - кто сейчас в системе
+0 - выход
+Выберите пункт: 0
+[?2004h]0;moldirrr@lab01: ~/lab11-two-shells[01;32mmoldirrr@lab01[00m:[01;34m~/lab11-two-shells[00m$ [7mexit[27mexit
+[?2004lexit
+Script done.
+[?2004h]0;moldirrr@lab01: ~/lab11-two-shells[01;32mmoldirrr@lab01[00m:[01;34m~/lab11-two-shells[00m$ [7mscript -c "bash scripts/tool.sh" evidence/bad-input-handling.txt[27m[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cscript -c "bash scripts/tool.sh" evidence/bad-input-handling.txt
+[?2004lScript started, output log file is 'evidence/bad-input-handling.txt'.
+
+1 - место на диске
+2 - 10 самых больших файлов
+3 - последние 20 записей лога
+4 - кто сейчас в системе
+0 - выход
+Выберите пункт: abc
+Ошибка: введите 1, 2, 3, 4 или 0
+
+1 - место на диске
+2 - 10 самых больших файлов
+3 - последние 20 записей лога
+4 - кто сейчас в системе
+0 - выход
+Выберите пункт: 2
+Введите путь к папке: /abc123
+Ошибка: такой папки нет. Пример: /var/log
+
+1 - место на диске
+2 - 10 самых больших файлов
+3 - последние 20 записей лога
+4 - кто сейчас в системе
+0 - выход
+Выберите пункт: 3 0
+Script done.
+[?2004h]0;moldirrr@lab01: ~/lab11-two-shells[01;32mmoldirrr@lab01[00m:[01;34m~/lab11-two-shells[00m$ [7mls -l evidence[27mls -l evidence
+[?2004ltotal 12
+-rw-rw-r-- 1 moldirrr moldirrr 1048 Dec 27 13:03 bad-input-handling.txt
+-rw-rw-r-- 1 moldirrr moldirrr 6447 Dec 27 13:01 session-bash.txt
+[?2004h]0;moldirrr@lab01: ~/lab11-two-shells[01;32mmoldirrr@lab01[00m:[01;34m~/lab11-two-shells[00m$ [7msudo apt install -y shellcheck[27msudo apt install -y shellcheck
+[?2004l[sudo: authenticate] Password: ****    
+Reading package lists... 0%Reading package lists... 100%                              Building dependency tree... 0%Building dependency tree... 0%Building dependency tree... 50%Building dependency tree... 50%                                Reading state information... 0%Reading state information... 0%                                shellcheck is already the newest version (0.11.0-2).
+Solving dependencies... 0%Solving dependencies... 10%                            Summary:
+  Upgrading: 0, Installing: 0, Removing: 0, Not Upgrading: 114
+[?2004h]0;moldirrr@lab01: ~/lab11-two-shells[01;32mmoldirrr@lab01[00m:[01;34m~/lab11-two-shells[00m$ [7mshellcheck scripts/tool.sh && echo "ShellCheck: замечаний нет" | tee evidence/shellcheck-clean.txt[27m[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cshellcheck scripts/tool.sh && echo "ShellCheck: замечаний нет" | tee evidence/shellcheck-clean.txt
+[?2004lShellCheck: замечаний нет
+[?2004h]0;moldirrr@lab01: ~/lab11-two-shells[01;32mmoldirrr@lab01[00m:[01;34m~/lab11-two-shells[00m$ [7m{ echo '$ shellcheck scripts/tool.sh'; shellcheck scripts/tool.sh; echo "exit code: $?"; shellcheck --version; } > eviden[27m[7mc[27m[7me/shellcheck-clean.txt [27m
+[7mcat evidence/shellcheck-clean.txt[27m[A[A]0;moldirrr@lab01: ~/lab11-two-shells[01;32mmoldirrr@lab01[00m:[01;34m~/lab11-two-shells[00m$ { echo '$ shellcheck scripts/tool.sh'; shellcheck scripts/tool.sh; echo "exit code: $?"; shellcheck --version; } > evidence/shellcheck-clean.txt
+cat evidence/shellcheck-clean.txt
+[?2004l$ shellcheck scripts/tool.sh
+exit code: 0
+ShellCheck - shell script analysis tool
+version: 0.11.0
+license: GNU General Public License, version 3
+website: https://www.shellcheck.net
+[?2004h]0;moldirrr@lab01: ~/lab11-two-shells[01;32mmoldirrr@lab01[00m:[01;34m~/lab11-two-shells[00m$ [7m(crontab -l 2>/dev/null; echo "* * * * * { date; df -h /; } >> $HOME/lab11-two-shells/evidence/scheduled-run-proof.txt 2>[27m[7m&[27m[7m1") | crontab - [27m
+[7mcrontab -l[27m[A[A]0;moldirrr@lab01: ~/lab11-two-shells[01;32mmoldirrr@lab01[00m:[01;34m~/lab11-two-shells[00m$ (crontab -l 2>/dev/null; echo "* * * * * { date; df -h /; } >> $HOME/lab11-two-shells/evidence/scheduled-run-proof.txt 2>&1") | crontab -
+crontab -l
+[?2004l* * * * * { date; df -h /; } >> /home/moldirrr/lab11-two-shells/evidence/scheduled-run-proof.txt 2>&1
+[?2004h]0;moldirrr@lab01: ~/lab11-two-shells[01;32mmoldirrr@lab01[00m:[01;34m~/lab11-two-shells[00m$ 
+Script done on 2026-12-27 13:17:45+00:00 [COMMAND_EXIT_CODE="0"]

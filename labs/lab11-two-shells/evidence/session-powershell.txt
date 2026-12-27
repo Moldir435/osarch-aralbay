@@ -1,0 +1,105 @@
+**********************
+Начало расшифровки PowerShell
+Время начала: 20261227160429
+Имя пользователя: DESKTOP-1HG3BPO\Huawei
+Пользователь, от имени которого выполняется запуск: DESKTOP-1HG3BPO\Huawei
+Имя конфигурации: 
+Компьютер: DESKTOP-1HG3BPO (Microsoft Windows NT 10.0.26100.0)
+Ведущее приложение: C:\Users\Huawei\AppData\Local\Microsoft\WindowsApps\pwsh.exe
+Идентификатор процесса: 6020
+PSVersion: 7.7.1
+PSEdition: Core
+GitCommitId: 7.7.1
+OS: Microsoft Windows 10.0.26100
+Platform: Win32NT
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1, 6.0, 7.0
+PSRemotingProtocolVersion: 2.4
+SerializationVersion: 1.1.0.1
+WSManStackVersion: 3.0
+**********************
+Расшифровка начата, выходной файл — evidence\session-powershell.txt
+PS C:\Users\Huawei\osarch-aralbay\repo_starter\labs\lab11-two-shells> .\scripts\tool.ps1
+
+1 - место на диске
+2 - 10 самых больших файлов
+3 - последние 20 записей лога
+4 - кто сейчас в системе
+0 - выход
+
+Name         Used         Free
+----         ----         ----
+C    132304465920 379682684928
+Temp 132304465920 379682684928
+
+
+1 - место на диске
+2 - 10 самых больших файлов
+3 - последние 20 записей лога
+4 - кто сейчас в системе
+0 - выход
+
+Length FullName
+------ --------
+ 24437 C:\Users\Huawei\osarch-aralbay\repo_starter.zip
+  2082 C:\Users\Huawei\osarch-aralbay\repo_starter\README.md
+  1916 C:\Users\Huawei\osarch-aralbay\repo_starter\labs\lab00-inventory\README.md
+  1515 C:\Users\Huawei\osarch-aralbay\repo_starter\labs\lab11-two-shells\evidence\session-powershell.txt
+  1423 C:\Users\Huawei\osarch-aralbay\repo_starter\labs\lab11-two-shells\scripts\tool.ps1
+   629 C:\Users\Huawei\osarch-aralbay\repo_starter\labs\lab00-inventory\evidence\memory.txt
+   502 C:\Users\Huawei\osarch-aralbay\repo_starter\tickets\ticket2-office-spec\README.md
+   499 C:\Users\Huawei\osarch-aralbay\repo_starter\tickets\ticket5-onboarding\README.md
+   496 C:\Users\Huawei\osarch-aralbay\repo_starter\tickets\ticket3-network-fault\README.md
+   495 C:\Users\Huawei\osarch-aralbay\repo_starter\tickets\ticket4-hr-csv\README.md
+
+
+1 - место на диске
+2 - 10 самых больших файлов
+3 - последние 20 записей лога
+4 - кто сейчас в системе
+0 - выход
+
+TimeCreated          Id ProviderName
+-----------          -- ------------
+27.12.2026 15:56:40 114 Microsoft-Windows-HttpService
+27.12.2026 15:51:34 113 Microsoft-Windows-HttpService
+27.12.2026 15:46:29 114 Microsoft-Windows-HttpService
+27.12.2026 15:41:45  16 Microsoft-Windows-Kernel-General
+27.12.2026 15:41:45  16 Microsoft-Windows-Kernel-General
+27.12.2026 15:41:45  16 Microsoft-Windows-Kernel-General
+27.12.2026 15:41:45  16 Microsoft-Windows-Kernel-General
+27.12.2026 15:41:42  16 Microsoft-Windows-Kernel-General
+27.12.2026 15:41:23 113 Microsoft-Windows-HttpService
+27.12.2026 15:39:08   1 Microsoft-Windows-Kernel-General
+27.12.2026 15:39:08  24 Microsoft-Windows-Kernel-General
+27.12.2026 15:39:08   1 Microsoft-Windows-Kernel-General
+27.12.2026 15:39:08  24 Microsoft-Windows-Kernel-General
+27.12.2026 15:39:08  35 Microsoft-Windows-Time-Service
+27.12.2026 15:39:08   1 Microsoft-Windows-Kernel-General
+27.12.2026 15:39:08  24 Microsoft-Windows-Kernel-General
+27.12.2026 15:39:10  37 Microsoft-Windows-Time-Service
+27.12.2026 15:39:10  37 Microsoft-Windows-Time-Service
+27.12.2026 15:39:10  37 Microsoft-Windows-Time-Service
+27.12.2026 15:39:10  37 Microsoft-Windows-Time-Service
+
+
+1 - место на диске
+2 - 10 самых больших файлов
+3 - последние 20 записей лога
+4 - кто сейчас в системе
+0 - выход
+
+UserName
+--------
+DESKTOP-1HG3BPO\Huawei
+
+
+1 - место на диске
+2 - 10 самых больших файлов
+3 - последние 20 записей лога
+4 - кто сейчас в системе
+0 - выход
+PS C:\Users\Huawei\osarch-aralbay\repo_starter\labs\lab11-two-shells> Stop-Transcript
+**********************
+Завершение расшифровки PowerShell
+Время окончания: 20261227160648
+**********************
