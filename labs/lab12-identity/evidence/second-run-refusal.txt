@@ -1,0 +1,6 @@
+$ sudo bash scripts/onboard.sh aigerim
+Отказ: пользователь aigerim уже существует. Ничего не изменено.
+exit code: 2
+PS> .\scripts\onboard.ps1 -Name aigerim
+Отказ: пользователь aigerim уже существует. Ничего не изменено.
+exit code: 2

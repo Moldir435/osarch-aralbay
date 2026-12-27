@@ -1,0 +1,102 @@
+=== Users ===
+root:x:0:0:root:/root:/bin/bash
+daemon:x:1:1:daemon:/usr/sbin:/usr/sbin/nologin
+bin:x:2:2:bin:/bin:/usr/sbin/nologin
+sys:x:3:3:sys:/dev:/usr/sbin/nologin
+sync:x:4:65534:sync:/bin:/bin/sync
+games:x:5:60:games:/usr/games:/usr/sbin/nologin
+man:x:6:12:man:/var/cache/man:/usr/sbin/nologin
+lp:x:7:7:lp:/var/spool/lpd:/usr/sbin/nologin
+mail:x:8:8:mail:/var/mail:/usr/sbin/nologin
+news:x:9:9:news:/var/spool/news:/usr/sbin/nologin
+uucp:x:10:10:uucp:/var/spool/uucp:/usr/sbin/nologin
+proxy:x:13:13:proxy:/bin:/usr/sbin/nologin
+www-data:x:33:33:www-data:/var/www:/usr/sbin/nologin
+backup:x:34:34:backup:/var/backups:/usr/sbin/nologin
+list:x:38:38:Mailing List Manager:/var/list:/usr/sbin/nologin
+irc:x:39:39:ircd:/run/ircd:/usr/sbin/nologin
+_apt:x:42:65534::/nonexistent:/usr/sbin/nologin
+nobody:x:65534:65534:nobody:/nonexistent:/usr/sbin/nologin
+systemd-network:x:998:998:systemd Network Management:/:/usr/sbin/nologin
+dhcpcd:x:997:997:DHCP Client Daemon:/usr/lib/dhcpcd:/bin/false
+messagebus:x:996:996:System Message Bus:/nonexistent:/usr/sbin/nologin
+systemd-resolve:x:990:990:systemd Resolver:/:/usr/sbin/nologin
+_chrony:x:989:989:Chrony Daemon:/var/lib/chrony:/usr/sbin/nologin
+usbmux:x:100:46:usbmux daemon:/var/lib/usbmux:/usr/sbin/nologin
+polkitd:x:988:988:User for polkitd:/:/usr/sbin/nologin
+syslog:x:101:103::/nonexistent:/usr/sbin/nologin
+uuidd:x:102:104::/run/uuidd:/usr/sbin/nologin
+tcpdump:x:986:986:tcpdump:/nonexistent:/usr/sbin/nologin
+tss:x:985:985:tss user for tpm2:/:/usr/sbin/nologin
+landscape:x:103:106::/var/lib/landscape:/usr/sbin/nologin
+fwupd-refresh:x:984:984:Firmware update daemon:/var/lib/fwupd:/usr/sbin/nologin
+moldirrr:x:1000:1000:moldir:/home/moldirrr:/bin/bash
+sshd:x:983:65534:sshd user:/run/sshd:/usr/sbin/nologin
+aigerim:x:1001:1002::/home/aigerim:/bin/bash
+=== Groups ===
+root:x:0:
+daemon:x:1:
+bin:x:2:
+sys:x:3:
+adm:x:4:syslog,moldirrr
+tty:x:5:
+disk:x:6:
+lp:x:7:
+mail:x:8:
+news:x:9:
+uucp:x:10:
+man:x:12:
+proxy:x:13:
+kmem:x:15:
+dialout:x:20:
+fax:x:21:
+voice:x:22:
+cdrom:x:24:moldirrr
+floppy:x:25:
+tape:x:26:
+sudo:x:27:moldirrr
+audio:x:29:
+dip:x:30:moldirrr
+www-data:x:33:
+backup:x:34:
+operator:x:37:
+list:x:38:
+irc:x:39:
+src:x:40:
+shadow:x:42:
+utmp:x:43:
+video:x:44:
+sasl:x:45:
+plugdev:x:46:moldirrr
+staff:x:50:
+games:x:60:
+users:x:100:moldirrr
+nogroup:x:65534:
+systemd-journal:x:999:
+systemd-network:x:998:
+dhcpcd:x:997:
+lxd:x:101:moldirrr
+messagebus:x:996:
+input:x:995:
+sgx:x:994:
+clock:x:993:
+kvm:x:992:
+render:x:991:
+systemd-resolve:x:990:
+_ssh:x:102:
+_chrony:x:989:
+polkitd:x:988:
+crontab:x:987:
+syslog:x:103:
+uuidd:x:104:
+rdma:x:105:
+tcpdump:x:986:
+tss:x:985:
+landscape:x:106:
+fwupd-refresh:x:984:
+moldirrr:x:1000:
+employees:x:1001:aigerim
+aigerim:x:1002:
+=== /home ===
+drwx------  2 aigerim  aigerim  4096 Dec 27 18:40 /home/aigerim
+drwxr-x--- 12 moldirrr moldirrr 4096 Dec 27 18:27 /home/moldirrr

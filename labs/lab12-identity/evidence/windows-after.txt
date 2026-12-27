@@ -1,0 +1,64 @@
+=== Users ===
+
+Name               Enabled
+----               -------
+aigerim               True
+DefaultAccount       False
+Huawei                True
+WDAGUtilityAccount   False
+Администратор        False
+Гость                False
+
+
+=== Groups ===
+
+Name
+----
+employees
+__vmware__
+IIS_IUSRS
+Администраторы
+Администраторы Hyper-V
+Владельцы устройства
+Гости
+Криптографические операторы
+Операторы архива
+Операторы настройки сети
+Операторы оборудования пользовательского режима
+Операторы помощи по контролю учетных записей
+Опытные пользователи
+Пользователи
+Пользователи DCOM
+Пользователи OpenSSH
+Пользователи журналов производительности
+Пользователи системного монитора
+Пользователи удаленного рабочего стола
+Пользователи удаленного управления
+Репликатор
+Управляемая системой группа учетных записей
+Читатели журнала событий
+
+
+=== Administrators ===
+
+Name
+----
+DESKTOP-1HG3BPO\Администратор
+DESKTOP-1HG3BPO\Huawei
+
+
+=== employees ===
+
+Name
+----
+DESKTOP-1HG3BPO\aigerim
+
+
+=== C:\Employees ===
+
+Path           : Microsoft.PowerShell.Core\FileSystem::C:\Employees\aigerim
+AccessToString : NT AUTHORITY\СИСТЕМА Allow  FullControl
+                 BUILTIN\Администраторы Allow  FullControl
+                 DESKTOP-1HG3BPO\aigerim Allow  Modify, Synchronize
+
+
